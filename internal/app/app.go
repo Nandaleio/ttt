@@ -31,6 +31,7 @@ import (
 type App struct {
 	animationPending bool
 	animationDue     time.Time
+	themeFade        themeFade
 	debugger         debuggerState
 	Root             *ui.Root
 	RootBox          *widgets.VStackWidget
